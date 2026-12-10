@@ -1,0 +1,6 @@
+{
+  "name": "ScamShield",
+  "description": "AI-assisted scam detection console to analyze suspicious SMS, WhatsApp, and email messages, inspect hidden urgency, deceptive links, and data traps, and configure protection and REST API controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
